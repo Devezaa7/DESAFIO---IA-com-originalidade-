@@ -1,4 +1,5 @@
-# DESAFIO---IA-com-originalidade-
+🪄  Verificação de aprendizagem Semanal
+
 # 📚 Cards de Estudo
 
 Aplicação web para criar cards de estudo de forma dinâmica, desenvolvida com HTML, CSS e JavaScript puro.
